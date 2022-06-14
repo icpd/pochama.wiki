@@ -15,7 +15,7 @@ Usage:
 Available Commands:
   completion  Generate the autocompletion script for the specified shell
   help        Help about any command
-  sshtunnel   one key starts multiple ssh tunnels
+  sshtunnel   One key starts multiple ssh tunnels
   version     Print the version number of pochama
 
 Flags:
