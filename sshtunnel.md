@@ -4,9 +4,9 @@ One key starts multiple ssh tunnels
 
 1. create a config file in $HOME/.config/pochama/sshtunnel.yaml, like this:
 ```yaml
-user: "whoisix"
+user: "ipcd"
 password: "r^!#3vC12340KjH"
-privatekey: "/Users/whoisix/.ssh/id_rsa"
+privatekey: "/Users/icpd/.ssh/id_rsa"
 server: "123.45.67.89:22"
 tunnels:
     - local: ":3388"
