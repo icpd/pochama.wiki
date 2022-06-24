@@ -15,7 +15,7 @@ tunnels:
     - local: ":6379"
       remote: "redis.rds.com:6379"
 ```
-or use `pochama sshtunnel --initcfg` to create this config file.
+or use `pochama sshtunnel --initconfig` to create this config file.
 
 user: your ssh username
 password: your ssh password, if set privatekey, will use privatekey to login
