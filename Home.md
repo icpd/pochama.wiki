@@ -17,11 +17,12 @@ Available Commands:
   help        Help about any command
   sshtunnel   One key starts multiple ssh tunnels
   version     Print the version number of pochama
+  yapi        yapi cli tool
 
 Flags:
   -d, --dir string   config file directory (default is $HOME/.config/pochama)
   -h, --help         help for pochama
-      --initcfg      create default config file only if the file does not exist
+      --initconfig   create default config file only if the file does not exist
 
 Use "pochama [command] --help" for more information about a command.
 
